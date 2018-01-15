@@ -1,4 +1,4 @@
-This document is how to set up the 
+This document is how to set up your computer for programming the robot.
 
 Overview of the control system, including a step by step guide to setting it up: http://wpilib.screenstepslive.com/s/currentCS/m/getting_started
 
@@ -13,4 +13,5 @@ FIRST Documentation: http://wpilib.screenstepslive.com/s/currentCS/m/getting_sta
 Install the CTRE Phoenix Framework:
 http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources
 
+Set up SSH keys with GitHub and Eclipse
 
