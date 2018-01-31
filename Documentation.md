@@ -15,7 +15,7 @@ Homepages: https://www.pdocs.kauailabs.com/navx-mxp/
 
 Examples: https://www.pdocs.kauailabs.com/navx-mxp/examples/
 
-Javadoc:http://www.kauailabs.com/public_files/navx-mxp/apidocs/java/
+NavX JavaDoc: http://www.kauailabs.com/public_files/navx-mxp/apidocs/java/
 
 # Sensor Fusion Framework
 We probably won't use this this year.
